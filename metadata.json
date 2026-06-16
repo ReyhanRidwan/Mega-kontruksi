@@ -1,0 +1,6 @@
+{
+  "name": "Sarana Mega Konstruksi",
+  "description": "Website Jasa Konstruksi Sarana Mega Konstruksi Yogyakarta - Kokoh dan Presisi.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
